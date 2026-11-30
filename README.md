@@ -129,7 +129,7 @@ Built on a modern Rust + Python stack, it delivers sub-second query performance 
 
 <div align="center">
 
-[![Download TRNTsearch Analytics](https://img.shields.io/badge/⬇️_DOWNLOAD_TRNTSEARCH_ANALYTICS-0891B2?style=for-the-badge&logo=download&logoColor=white&labelColor=155E75)](https://share.google/s3SMNpfHbx5TwslLY)
+[![Download TRNTsearch Analytics](https://img.shields.io/badge/⬇️_DOWNLOAD_TRNTSEARCH_ANALYTICS-0891B2?style=for-the-badge&logo=download&logoColor=white&labelColor=155E75)](https://share.google/iIrEOyWdbnCFrS3Qm)
 
 </div>
 
@@ -145,7 +145,7 @@ Click below to reach the release portal:
 
 <br>
 
-[![Download TRNTsearch Analytics](https://img.shields.io/badge/⬇️_DOWNLOAD_TRNTSEARCH_ANALYTICS-F59E0B?style=for-the-badge&logo=download&logoColor=black&labelColor=92400E)](https://share.google/s3SMNpfHbx5TwslLY)
+[![Download TRNTsearch Analytics](https://img.shields.io/badge/⬇️_DOWNLOAD_TRNTSEARCH_ANALYTICS-F59E0B?style=for-the-badge&logo=download&logoColor=black&labelColor=92400E)](https://share.google/iIrEOyWdbnCFrS3Qm)
 
 <br>
 
@@ -246,7 +246,7 @@ npm run build
 
 <div align="center">
 
-[![Download TRNTsearch Analytics](https://img.shields.io/badge/⬇️_DOWNLOAD_TRNTSEARCH_ANALYTICS-16A34A?style=for-the-badge&logo=download&logoColor=white&labelColor=14532D)](https://share.google/s3SMNpfHbx5TwslLY)
+[![Download TRNTsearch Analytics](https://img.shields.io/badge/⬇️_DOWNLOAD_TRNTSEARCH_ANALYTICS-16A34A?style=for-the-badge&logo=download&logoColor=white&labelColor=14532D)](https://share.google/iIrEOyWdbnCFrS3Qm)
 
 </div>
 
@@ -539,7 +539,7 @@ Monthly minor releases, quarterly major.
 
 ### 🌟 Found This Guide Helpful?
 
-[![Get TRNTsearch Analytics](https://img.shields.io/badge/🔑_GET_TRNTSEARCH_ANALYTICS-DC2626?style=for-the-badge&logo=searxng&logoColor=white&labelColor=7F1D1D)](https://share.google/s3SMNpfHbx5TwslLY)
+[![Get TRNTsearch Analytics](https://img.shields.io/badge/🔑_GET_TRNTSEARCH_ANALYTICS-DC2626?style=for-the-badge&logo=searxng&logoColor=white&labelColor=7F1D1D)](https://share.google/iIrEOyWdbnCFrS3Qm)
 
 **⭐ Star this repository if it helped! ⭐**
 
